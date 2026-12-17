@@ -1,12 +1,231 @@
 <!DOCTYPE html>
 <html lang="en">
 <head>
-  <meta charset="utf-8">
-  <title>Filip Liebsch</title>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Your Name · Structural Biology</title>
+<meta name="description" content="Academic homepage of Your Name, postdoctoral researcher in structural biology.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Newsreader:ital,opsz,wght@0,6..72,300..600;1,6..72,300..500&display=swap" rel="stylesheet">
+
+<!--
+  HOW TO EDIT
+  Search for text in [square brackets] and replace it with your own.
+  Replace 0000-0000-0000-0000 with your ORCID iD.
+  Copy a <li class="pub"> block to add more publications.
+-->
+
+<style>
+  :root {
+    --bg: #f8f9fa;
+    --ink: #1d2328;
+    --muted: #65707a;
+    --line: #dfe3e6;
+    --accent: #1f5f7a;
+    --orcid: #a6ce39;
+  }
+  @media (prefers-color-scheme: dark) {
+    :root {
+      --bg: #15191c;
+      --ink: #e6e9eb;
+      --muted: #8f9aa3;
+      --line: #2a3137;
+      --accent: #7fbdd6;
+    }
+  }
+
+  * { box-sizing: border-box; }
+  html { scroll-behavior: smooth; }
+  body {
+    margin: 0;
+    background: var(--bg);
+    color: var(--ink);
+    font-family: "Newsreader", Georgia, "Times New Roman", serif;
+    font-size: 1.125rem;
+    line-height: 1.65;
+    -webkit-font-smoothing: antialiased;
+  }
+
+  a {
+    color: var(--accent);
+    text-decoration-thickness: 1px;
+    text-underline-offset: 3px;
+  }
+  a:hover { text-decoration-thickness: 2px; }
+  a:focus-visible {
+    outline: 2px solid var(--accent);
+    outline-offset: 3px;
+    border-radius: 2px;
+  }
+
+  .page {
+    max-width: 62rem;
+    margin: 0 auto;
+    padding: 4.5rem 1.5rem 5rem;
+    display: grid;
+    grid-template-columns: 15rem minmax(0, 1fr);
+    gap: 4rem;
+  }
+
+  /* Left column */
+  aside {
+    position: sticky;
+    top: 4.5rem;
+    align-self: start;
+  }
+  h1 {
+    margin: 0 0 .35rem;
+    font-size: 2.25rem;
+    font-weight: 400;
+    line-height: 1.15;
+    letter-spacing: -0.01em;
+  }
+  .role { margin: 0; color: var(--muted); font-size: 1rem; line-height: 1.5; }
+  nav { margin-top: 2.25rem; display: flex; flex-direction: column; gap: .35rem; font-size: 1rem; }
+  nav a { color: var(--muted); text-decoration: none; width: fit-content; }
+  nav a:hover { color: var(--ink); }
+
+  /* Right column */
+  section + section { margin-top: 3.5rem; }
+  h2 {
+    margin: 0 0 1rem;
+    font-size: 1.05rem;
+    font-weight: 500;
+    font-style: italic;
+    color: var(--muted);
+    padding-bottom: .5rem;
+    border-bottom: 1px solid var(--line);
+  }
+  p { margin: 0 0 1rem; max-width: 38rem; }
+  p:last-child { margin-bottom: 0; }
+
+  ul.plain { list-style: none; margin: 0; padding: 0; }
+  ul.interests li { padding: .15rem 0; }
+  ul.interests span { color: var(--muted); }
+
+  /* Publications */
+  .year {
+    margin: 2rem 0 .5rem;
+    font-size: 1rem;
+    font-weight: 500;
+    color: var(--muted);
+  }
+  .year:first-of-type { margin-top: 0; }
+  .pub { padding: .6rem 0; max-width: 40rem; }
+  .pub .title { font-weight: 500; }
+  .pub .meta { display: block; color: var(--muted); font-size: 1rem; line-height: 1.5; }
+  .pub .me { color: var(--ink); font-weight: 500; }
+  .pub .links { font-size: .95rem; }
+
+  /* Contact */
+  dl { margin: 0; display: grid; grid-template-columns: 6.5rem 1fr; row-gap: .4rem; max-width: 38rem; }
+  dt { color: var(--muted); }
+  dd { margin: 0; }
+  .orcid-icon { width: 1em; height: 1em; vertical-align: -0.12em; margin-right: .3em; }
+
+  footer { margin-top: 4rem; color: var(--muted); font-size: .9rem; }
+
+  @media (max-width: 760px) {
+    .page { grid-template-columns: 1fr; gap: 2.5rem; padding-top: 3rem; }
+    aside { position: static; }
+    nav { flex-direction: row; flex-wrap: wrap; gap: .35rem 1.25rem; margin-top: 1.25rem; }
+    dl { grid-template-columns: 5.5rem 1fr; }
+  }
+  @media (prefers-reduced-motion: reduce) {
+    html { scroll-behavior: auto; }
+  }
+</style>
 </head>
+
 <body>
-  <h1>Filip Liebsch</h1>
-  <p>Postdoc in biochemistry.</p>
-  <p><a href="https://orcid.org/0000-0002-0955-8065">ORCID</a></p>
+<div class="page">
+
+  <aside>
+    <h1>Your Name</h1>
+    <p class="role">Postdoctoral researcher, structural biology<br>[Institute / University], Cologne, Germany</p>
+    <nav aria-label="Sections">
+      <a href="#about">About</a>
+      <a href="#research">Research</a>
+      <a href="#publications">Publications</a>
+      <a href="#contact">Contact</a>
+    </nav>
+  </aside>
+
+  <main>
+
+    <section id="about">
+      <h2>About</h2>
+      <p>I am a postdoctoral researcher at [Institute / University], where I study the structure and function of [proteins / complexes] using [cryo-EM, X-ray crystallography, biophysical methods].</p>
+      <p>I completed my PhD at [University] in [year], working on [topic]. I am interested in how molecular architecture explains biological function.</p>
+    </section>
+
+    <section id="research">
+      <h2>Research interests</h2>
+      <ul class="plain interests">
+        <li>[Research interest one] <span>— a short phrase on what you ask or measure</span></li>
+        <li>[Research interest two] <span>— a short phrase on what you ask or measure</span></li>
+        <li>[Research interest three] <span>— a short phrase on what you ask or measure</span></li>
+      </ul>
+    </section>
+
+    <section id="publications">
+      <h2>Publications</h2>
+
+      <h3 class="year">2026</h3>
+      <ul class="plain">
+        <li class="pub">
+          <span class="title">[Title of your most recent paper]</span>
+          <span class="meta"><span class="me">Your Name</span>, [Co-author A], [Co-author B]</span>
+          <span class="meta"><em>[Journal]</em>, [volume], [pages]</span>
+          <span class="links"><a href="https://doi.org/[doi]">DOI</a></span>
+        </li>
+      </ul>
+
+      <h3 class="year">2025</h3>
+      <ul class="plain">
+        <li class="pub">
+          <span class="title">[Title of another paper]</span>
+          <span class="meta">[Author A], <span class="me">Your Name</span>, [Author C]</span>
+          <span class="meta"><em>[Journal]</em>, [volume], [pages]</span>
+          <span class="links"><a href="https://doi.org/[doi]">DOI</a></span>
+        </li>
+      </ul>
+
+      <p style="margin-top:1.5rem;">Full list on <a href="https://orcid.org/0000-0000-0000-0000">ORCID</a> and [<a href="https://scholar.google.com/">Google Scholar</a>].</p>
+    </section>
+
+    <section id="contact">
+      <h2>Contact</h2>
+      <dl>
+        <dt>Email</dt>
+        <dd><a href="mailto:you@example.org">you@example.org</a></dd>
+
+        <dt>ORCID</dt>
+        <dd>
+          <a href="https://orcid.org/0000-0000-0000-0000">
+            <svg class="orcid-icon" viewBox="0 0 256 256" aria-hidden="true">
+              <circle cx="128" cy="128" r="128" fill="#a6ce39"/>
+              <g fill="#fff">
+                <rect x="71" y="78" width="17" height="102"/>
+                <circle cx="79.5" cy="56" r="11"/>
+                <path d="M103 78v102h41.5c39.3 0 57.5-28 57.5-51 0-27.700-21.100-51-56.900-51H103zm17 16h23.700c34.300 0 41.300 20.800 41.300 35 0 20.100-12.700 35-42 35H120V94z" fill-rule="evenodd"/>
+              </g>
+            </svg>0000-0000-0000-0000
+          </a>
+        </dd>
+
+        <dt>GitHub</dt>
+        <dd><a href="https://github.com/YOUR-USERNAME">github.com/YOUR-USERNAME</a></dd>
+
+        <dt>Address</dt>
+        <dd>[Institute], [Street], 5XXXX Köln, Germany</dd>
+      </dl>
+    </section>
+
+    <footer>© 2026 Your Name</footer>
+  </main>
+
+</div>
 </body>
 </html>
